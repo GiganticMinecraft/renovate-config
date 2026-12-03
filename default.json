@@ -3,7 +3,9 @@
   "extends": ["config:recommended"],
   "schedule": ["before 3am"],
   "timezone": "Asia/Tokyo",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "labels": ["dependencies"],
   "major": {
     "dependencyDashboardApproval": true
