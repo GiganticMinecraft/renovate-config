@@ -5,7 +5,7 @@
   "description": "Renovate Config for use with GiganticMinecraft",
   "license": "MIT",
   "engines": {
-    "node": "24.22.3",
+    "node": "24.24.0",
     "pnpm": "12.23.0"
   },
   "engineStrict": true,
